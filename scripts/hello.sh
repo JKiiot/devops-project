@@ -1,2 +1,2 @@
-echo "hello from main"
+echo "hello from main and branch"
 echo "world"
