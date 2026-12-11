@@ -1,3 +1,7 @@
 *.log
 logs/
 *.text
+logs/
+* .text
+logs/
+*.txt
